@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión en Roblox</title>
+    <style>
+        /* ===== FONDO ===== */
+        body{
+            margin:0;
+            height:100vh;
+            font-family:Arial, sans-serif;
+            /* cámara cerca (zoom hacia adelante) */
+            background:url("fondo.png") center center / cover no-repeat fixed;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction: column;
+        }
+        /* ===== LOGIN BOX ===== */
+        .box{
+            background:#3b3b3be8;
+            backdrop-filter: blur(8px);
+            padding:28px;
+            border-radius:12px;
+            /* más largo y mejor para móvil */
+            width:90%;
+            max-width:340px;
+            color:white;
+            text-align:center;
+            box-shadow:0 0 25px rgba(0,0,0,0.5);
+            margin-bottom: 20px;
+        }
+        /* ===== INPUTS ===== */
+        input{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border:1px solid #555;
+            border-radius:6px;
+            background:#5c5c5c;
+            color:white;
+            font-size:14px;
+        }
+        input::placeholder{
+            color:white;
+            opacity:.8;
+        }
+        /* ===== BOTONES ===== */
+        button{
+            width:100%;
+            padding:12px;
+            margin-top:10px;
+            border-radius:6px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:.25s;
+        }
+        /* botón principal */
+        #btn{
+            background:#3b3b3b;
+            color:white;
+            border:2px solid white;
+        }
+        #btn:hover{
+            background:#4a4a4a;
+        }
+        /* secundarios */
+        .btn-sec{
+            background:#5c5c5c;
+            border:none;
+            color:white;
+        }
+        .btn-sec:hover{
+            background:#6a6a6a;
+        }
+        .link,.reg{
+            margin-top:15px;
+            font-size:12px;
+            color:white;
+        }
+        /* ===== LOADING ===== */
+        .loading{
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:black;
+            color:white;
+            display:none;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            font-size:20px;
+        }
+        .spinner{
+            width:40px;
+            height:40px;
+            border:4px solid #555;
+            border-top:4px solid white;
+            border-radius:50%;
+            animation:spin 1s linear infinite;
+            margin-bottom:15px;
+        }
+        @keyframes spin{
+            100%{transform:rotate(360deg);}
+        }
+    </style>
+</head>
+<body>
+    <!-- LOGIN -->
+    <div class="box" id="loginBox">
+        <h2 style="margin-top:0;">Iniciar sesión en Roblox</h2>
+        <input type="text" placeholder="Usuario/correo/teléfono">
+
